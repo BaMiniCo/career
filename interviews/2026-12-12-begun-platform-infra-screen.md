@@ -56,3 +56,6 @@ New, not on resume (confirm): Minikube deploy previews at Blinkit; live breach c
 - **Strongest:** 5X control-plane migration (real, you wrote the plan), Terraform stop rule, state-in-target problem.
 - **Fix first:** numbers drifting from the resume; reading scripts word for word; long answers; "Singer SDK" pronunciation.
 - **Before the real 15-min AI interview:** fill the numbers in `work/5x-control-plane-migration.md`, list 2–3 blog titles, confirm the Meltano outside-work and IP rules.
+
+## Close
+- Bot: no timeline; team reviews and emails if matched. Outside-work policy: ask support@begun.com.
