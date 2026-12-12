@@ -21,3 +21,25 @@ Source: resume in github.com/BaMiniCo/portfolio, 2026 version.
 3. **Middle-mile tracking (Blinkit):** 20 warehouses, ~600 dark stores, ~4,000 truck trips/day.
 4. **Keyless tables bug (target-clickhouse):** tables collapsed to one row; found and fixed.
 5. **200K-token context overflow (Meltano):** found and fixed in the AI diagnosis flow.
+
+## Stated in interviews, not on the resume (confirm, then add to resume)
+
+- Business Central connector for Britannia Bank: Entra ID OAuth app, one-click "Connect with Microsoft", built in 3 days.
+- Kafka, Celery and Temporal for async work (Meltano, Blinkit).
+- React full-time recently (details still missing).
+- Agent swarm incident: 92 pipelines failed, thousands of agent runs, context mixed between pipelines.
+
+## Self-healing pipelines: built vs planned
+
+| Built (as you stated) | Planned (design only) |
+|---|---|
+| Monitoring agent: diagnose with Claude, write fix, open PR | Reviewer labels on each diagnosis |
+| Human review on every fix | Golden set of past failures, replayed |
+| Diagnosis in app + alert email | Shadow mode → auto-merge per failure type |
+| Parallel, cached context prep; 200K overflow fix | Gates: agreement, precision lower bound |
+| Per-pipeline context buckets + per-run lock | Sandbox replay, data checks |
+| ⚠️ Fail closed on run-ID mismatch (confirm) | |
+
+## Positioning
+
+Back-end-heavy full-stack engineer. For full-stack roles, say "I own features end to end, from database to React UI". Do not say "UI is my lowest preference" there.

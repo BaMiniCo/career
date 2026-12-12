@@ -4,3 +4,10 @@ Type: `full-time`, `contract`, `mock`. Result: `pending`, `passed`, `rejected`, 
 
 | Date | Company | Type | Role | Round | Result | Top gap | File |
 |---|---|---|---|---|---|---|---|
+| 2026-11 | Begun | contract | AI model training (coding) | Screen 1 | pending | Bot inflated built features | [file](2026-11-begun-ai-training-screen-1.md) |
+| 2026-11 | Begun | contract | Generalist expert ($80/hr) | Screen | pending | Design-doc years unclear | [file](2026-11-begun-generalist-expert-screen.md) |
+| 2026-11 | Begun | contract | SWE, foundational AI lab | Screen 2 | pending | No measured numbers | [file](2026-11-begun-ai-lab-swe-screen-2.md) |
+| 2026-11 | Begun | contract | Self-healing deep dive | Follow-up | pending | Built vs planned | [file](2026-11-begun-self-healing-deep-dive.md) |
+| 2026-11 | Domain Expert Interview | contract | Software design + connectors | Expert | pending | Weak "definition of done" | [file](2026-11-domain-expert-interview.md) |
+| 2026-11 | Unknown | unknown | HR/IT RAG design | Written exercise | pending | Answer not your own | [file](2026-11-rag-design-exercise.md) |
+| 2026-12-12 | Mock | mock | Full stack (AI-led) | Mock 1 | in progress | — | [file](2026-12-12-mock-fullstack.md) |
