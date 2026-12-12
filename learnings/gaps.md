@@ -10,10 +10,11 @@ Seen = how many interviews exposed this gap. Sort by Seen, highest first.
 | Invented "illustrative" stories said as real | 2 | 2026-12 | High | Only tell stories written in `work/`. Say "I would design it like…" for the rest | open |
 | Intro is personal, not professional | 2 | 2026-12 | High | Drill the 60-second professional intro (headline, 3 roles, 1 number each, why this role). Hobbies last, one line | open |
 | Real AI usage numbers unknown (tokens, cost) | 1 | 2026-12 | Medium | Check the Claude Code / console usage page monthly and note it in `profile.md` | open |
+| GKE move: said "from AWS", configs suggest Azure | 1 | 2026-12-12 | High | Confirm the source cloud | open |
 | Location mismatch: Odisha vs resume Bengaluru | 1 | 2026-12 | Low | Make resume and spoken answer match | open |
 | No measured numbers (latency, volume, counts) | 3 | 2026-11 | High | Run tap-usgs-earthquakes over one busy month; count requests, time it. Collect real numbers for each story | open |
 | Self-healing incident facts not written down | 3 | 2026-11 | High | Write `work/self-healing-swarm.md`: why the swarm started, the fix, how it was verified | open |
-| Front-end evidence thin on resume | 1 | 2026-12 | High | Write `work/react-current.md`: project, stack, one hard bug, one perf win | open |
+| Front-end evidence thin on resume | 1 | 2026-12 | High | Real evidence found: new React UI (Nov 2026). Add to resume; prepare one hard bug + one design choice | partly fixed |
 | Tools named without a design decision (Kafka, Celery, Temporal) | 1 | 2026-11 | Medium | Prepare one story: Temporal vs Celery choice, Kafka retries + idempotency | open |
 | "Definition of done" not technical | 1 | 2026-11 | Medium | Use answer-bank entry | open |
 | Process order muddled when spoken | 1 | 2026-11 | Medium | Drill: requirements → design doc → review → tests → build → staging → release | open |

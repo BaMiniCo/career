@@ -26,7 +26,7 @@ Source: resume in github.com/BaMiniCo/portfolio, 2026 version.
 
 - Business Central connector for Britannia Bank: Entra ID OAuth app, one-click "Connect with Microsoft", built in 3 days.
 - Kafka, Celery and Temporal for async work (Meltano, Blinkit).
-- React full-time recently (details still missing).
+- React full-time recently: the new React/TypeScript UI at Meltano, Nov–Dec 2026 (see `work/meltano-private-repos.md`).
 - Agent swarm incident: 92 pipelines failed, thousands of agent runs, context mixed between pipelines.
 
 ## Self-healing pipelines: built vs planned
@@ -39,6 +39,8 @@ Source: resume in github.com/BaMiniCo/portfolio, 2026 version.
 | Parallel, cached context prep; 200K overflow fix | Gates: agreement, precision lower bound |
 | Per-pipeline context buckets + per-run lock | Sandbox replay, data checks |
 | ⚠️ Fail closed on run-ID mismatch (confirm) | |
+| Reuse one diagnosis per plugin + exact error (MEL-852) | |
+| Pause diagnostics on a dead Claude key, notify members (MEL-852) | |
 
 ## Other facts stated in interviews
 
