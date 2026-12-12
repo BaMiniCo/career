@@ -40,3 +40,9 @@ New, not on resume (confirm): Minikube deploy previews at Blinkit; live breach c
 - **Worked:** real, current, deep Singer knowledge; clear goal (state lives with the data, easy rollback, time travel).
 - **Marked down:** ~3 min, many "so what happens"; didn't say the core insight (data + state committed together can't drift); no unsolved part named; "single HDK"; "deduplication" said for duplication.
 - Saved: `work/state-with-data-in-target.md`
+
+## Q9. Current pain + what success looks like
+- **Score:** 4/5 content, 3/5 delivery
+- **Worked:** clear failure modes (manual remap, duplicates, silent missed rows, full resync) and measurable success (bookmark = max replication key in destination, checked each run).
+- **Marked down:** read the drafted script almost word for word (sounds flat, AI may flag it); Snowpipe Streaming point opened the answer but was off-topic and never finished ("First is…" with no second); strong opener ("customers wouldn't even know") not linked to silent missed rows.
+- New fact: Snowflake target offers a load-method dropdown including Snowpipe Streaming, to cut customer compute cost. ⚠️ confirm your part.
