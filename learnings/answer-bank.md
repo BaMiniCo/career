@@ -62,3 +62,15 @@ Trace back to the first bad decision. Given what the model saw, was it reasonabl
 ## Deadline moved up 2 weeks
 **Asked at:** Domain Expert Interview
 Cut scope, not quality. Core streams first, short UAT on those, defer nice-to-haves (e.g. one-click OAuth), parallelise, write down each cut, offer a phased release early.
+
+## Retries vs real regressions in integration tests
+**Asked at:** Coding/DSA/testing mock
+Retry only an allowlist of transient errors (429, 5xx, timeouts, resets), bounded, with backoff. Never retry assertions, row counts, schema or auth errors. Report "passed after retry" separately. Pre-flight health check → "blocked", not fail. Check the data after a retry (duplicates). Track retry rates; quarantine with owner + expiry. Real case: serialized Zendesk CI to remove the cause.
+
+## Was the AI diagnosis right, or just plausible?
+**Asked at:** Coding/DSA/testing mock
+Injected failure = known cause = ground truth. Built: forced-failure SIT, human review of every fix. Next: structured expected answer (category, component, cited log line), decoy cases, negative cases, labelled set, then measure precision. Say built vs next clearly.
+
+## A problem AI couldn't solve alone
+**Asked at:** Coding/DSA/testing mock
+ClickHouse lock race: cause hidden in DB behaviour (FINAL by time), timing-only, AI can't run real processes. I built the 5-process repro (3/3 overlapped); AI helped with the fix after. Use only if AI was really tried.
