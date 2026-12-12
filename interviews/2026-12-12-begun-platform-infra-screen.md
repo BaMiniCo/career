@@ -46,3 +46,13 @@ New, not on resume (confirm): Minikube deploy previews at Blinkit; live breach c
 - **Worked:** clear failure modes (manual remap, duplicates, silent missed rows, full resync) and measurable success (bookmark = max replication key in destination, checked each run).
 - **Marked down:** read the drafted script almost word for word (sounds flat, AI may flag it); Snowpipe Streaming point opened the answer but was off-topic and never finished ("First is…" with no second); strong opener ("customers wouldn't even know") not linked to silent missed rows.
 - New fact: Snowflake target offers a load-method dropdown including Snowpipe Streaming, to cut customer compute cost. ⚠️ confirm your part.
+
+## Q10–Q13. Atomic move sequence, Snowflake snapshot binding, a year ago vs now, what's next
+- Design answers given: data + state in one transaction, merge by PK from an inclusive bookmark; lock and drain → clone schema AT(TIMESTAMP / STATEMENT) → validate → switch → resume; across accounts the lock is the whole guarantee.
+- Growth: "state is metadata, trust the process" → "state is part of correctness, prove invariants". Next: the same move for agent diagnoses.
+- ⚠️ All of this is design or in progress, not built. Keep saying so.
+
+## Overall
+- **Strongest:** 5X control-plane migration (real, you wrote the plan), Terraform stop rule, state-in-target problem.
+- **Fix first:** numbers drifting from the resume; reading scripts word for word; long answers; "Singer SDK" pronunciation.
+- **Before the real 15-min AI interview:** fill the numbers in `work/5x-control-plane-migration.md`, list 2–3 blog titles, confirm the Meltano outside-work and IP rules.
