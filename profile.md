@@ -42,6 +42,8 @@ Source: resume in github.com/BaMiniCo/portfolio, 2026 version.
 
 ## Other facts stated in interviews
 
+- 5X infra migration (see `work/5x-control-plane-migration.md`): documented all infra, moved manual work to Terraform, wrote the phased plan with per-step rollback. 5X acquired by Meltano ⚠️ confirm public.
+
 - Languages: Hindi (native), English (professional), Odia (read, write, speak).
 - AI tools: personal Claude Pro + Antigravity Pro; work Claude Enterprise + Antigravity Pro. Token totals not tracked yet.
 - Parallel agents: git worktree per agent, unique context ID per agent, logs routed to separate queues.

@@ -19,3 +19,11 @@
 | Airbyte migration for multiple clients | One enterprise data platform |
 
 New, not on resume (confirm): Minikube deploy previews at Blinkit; live breach containment at Meltano.
+
+## Q2. What technical documents, and for whom
+- Model answer given (engineers, customers, AI agents). Not scored.
+
+## Q3. One document you know well
+- **Score:** 4/5 content, 3/5 delivery
+- **Worked:** real migration, you wrote the plan; pilot, pre-flight, per-step rollback, parallel run, data checks, Terraform drift.
+- **Marked down:** no numbers; long and unordered; "we" vs "I" unclear; "cool-down period" and the drift point unclear.
