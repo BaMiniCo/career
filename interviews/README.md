@@ -10,4 +10,6 @@ Type: `full-time`, `contract`, `mock`. Result: `pending`, `passed`, `rejected`, 
 | 2026-11 | Begun | contract | Self-healing deep dive | Follow-up | pending | Built vs planned | [file](2026-11-begun-self-healing-deep-dive.md) |
 | 2026-11 | Domain Expert Interview | contract | Software design + connectors | Expert | pending | Weak "definition of done" | [file](2026-11-domain-expert-interview.md) |
 | 2026-11 | Unknown | unknown | HR/IT RAG design | Written exercise | pending | Answer not your own | [file](2026-11-rag-design-exercise.md) |
+| 2026-12 | Micro1 (Zara) | contract | AI training / labeling (inferred) | AI recruiter | pending | Intro not professional | [file](2026-12-micro1-zara-ai-recruiter.md) |
+| 2026-12 | Mock | mock | AI-native SWE panel | Mock | n/a | Invented stories vs built | [file](2026-12-mock-ai-native-swe-panel.md) |
 | 2026-12-12 | Mock | mock | Full stack (AI-led) | Mock 1 | in progress | — | [file](2026-12-12-mock-fullstack.md) |

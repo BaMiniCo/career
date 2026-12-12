@@ -39,6 +39,26 @@ Row counts reconcile with the source; incremental sync resumes from saved state;
 **Asked at:** Domain Expert Interview
 One or two strengths → top 2–3 gaps, each with why and a fix → one question back ("What's the rollback plan?").
 
+## Code, schema and docs disagree on a default
+**Asked at:** Micro1 (Zara)
+Code tells me what's true now; git history, tests, changelog and the owner tell me what's intended; upstream API limits and safety break ties; user impact decides how to fix. Then make the schema the one source and generate the doc from it.
+
+## Labels: intent vs background; guideline changes
+**Asked at:** Micro1 (Zara)
+Intent = the action someone must take (removal test). Implied requests count; don't invent a remedy. Guideline change: diff it, sort clarifications from rule changes, filter affected labels, sample before relabeling. A "clarification" that would flip any past label is substantive.
+
+## Roll back or keep investigating?
+**Asked at:** Micro1 (Zara)
+Restore first. Roll back if a recent change matches the timing and rollback is safe. Irreversible migration: protect data (pause writes, snapshot) → does old code run on the new schema? → code-only rollback, else roll forward with a flag or hotfix → backup restore last. Time-box, save evidence, communicate, write the runbook.
+
+## How would you write an agent loop?
+**Asked at:** AI-native SWE mock
+A plain loop you own. Schema-checked tool calls; step, token, time and cost budgets; read tools free, write tools behind approval; loop detection; trim and compact context, stable prefix for caching; checkpoint each step under a run ID; idempotency keys on side effects; retries + model fallback; full traces; eval set from real cases. One agent first.
+
+## Debug a bug in the agent loop
+**Asked at:** AI-native SWE mock
+Trace back to the first bad decision. Given what the model saw, was it reasonable? Wrong input → context. Bad call or confusing tool result → tool interface (run the tool alone). Right input, bad choice → model (replay several times, try a stronger model). Replay from checkpoint, change one thing at a time, add the case to the eval set.
+
 ## Deadline moved up 2 weeks
 **Asked at:** Domain Expert Interview
 Cut scope, not quality. Core streams first, short UAT on those, defer nice-to-haves (e.g. one-click OAuth), parallelise, write down each cut, offer a phased release early.

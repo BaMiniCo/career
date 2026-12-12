@@ -40,6 +40,12 @@ Source: resume in github.com/BaMiniCo/portfolio, 2026 version.
 | Per-pipeline context buckets + per-run lock | Sandbox replay, data checks |
 | ⚠️ Fail closed on run-ID mismatch (confirm) | |
 
+## Other facts stated in interviews
+
+- Languages: Hindi (native), English (professional), Odia (read, write, speak).
+- AI tools: personal Claude Pro + Antigravity Pro; work Claude Enterprise + Antigravity Pro. Token totals not tracked yet.
+- Parallel agents: git worktree per agent, unique context ID per agent, logs routed to separate queues.
+
 ## Positioning
 
 Back-end-heavy full-stack engineer. For full-stack roles, say "I own features end to end, from database to React UI". Do not say "UI is my lowest preference" there.
