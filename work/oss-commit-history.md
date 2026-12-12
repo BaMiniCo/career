@@ -27,3 +27,10 @@ Not covered: private Meltano repos, Linear tickets (Linear not connected), commi
 ## Corrections this gives profile.md
 - Lock race is in the **ClickHouse** state backend; the resume's "race-free lock" is backed by a real fix.
 - Docs rewrite is real documentation evidence for review/writing roles.
+
+## ClickHouse state-backend lock (read from the code, 2026-12-12)
+- ClickHouse has no UPDATE, no insert-conflict error, no transactions → **best-effort advisory lock** in a lock table (`ReplacingMergeTree(locked_at)`, TTL 5 min as a backstop).
+- Acquire: check holder (`FINAL`); if held, delete locks older than 5 min and re-check; if free, insert a candidate row with a UUID `lock_id`; **settle 1 s**; read **all** candidate rows for that state id (no `FINAL`); **lowest `lock_id` wins**; loser deletes its own row and retries; give up after 30 s with `StateIDLockedError`. Release deletes only its own row (state id + lock id).
+- Bug fixed: the old check verified right after insert with `FINAL`, which collapses by `locked_at`, not `lock_id`; two near-simultaneous acquirers each saw only their own row and both "won". **Reproduced: 5 processes racing, 3 of 3 runs had overlapping critical sections.**
+- Test: real concurrent processes log enter/exit to an events table; assert no overlap.
+- Limits: best-effort (depends on the settle window covering insert visibility); safe in practice because the platform runs one job per state id. Resume says "race-free" — say "closed the double-acquisition race" instead.
