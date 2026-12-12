@@ -27,3 +27,7 @@ New, not on resume (confirm): Minikube deploy previews at Blinkit; live breach c
 - **Score:** 4/5 content, 3/5 delivery
 - **Worked:** real migration, you wrote the plan; pilot, pre-flight, per-step rollback, parallel run, data checks, Terraform drift.
 - **Marked down:** no numbers; long and unordered; "we" vs "I" unclear; "cool-down period" and the drift point unclear.
+
+## Q4. What made the doc excellent, not just accurate + one real moment
+- Answer: written for the person running it (exact commands, pre-flight, per-step rollback, pilot). Moment: Terraform plan not clean → stop rule held, no apply. Not scored.
+- Added to Q2: many Meltano blog posts for customers and general readers.
