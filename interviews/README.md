@@ -15,4 +15,5 @@ Type: `full-time`, `contract`, `mock`. Result: `pending`, `passed`, `rejected`, 
 | 2026-12-12 | Begun | contract | Platform & Infra Engineer ($150–175/hr) | Screen | pending | Numbers drift from resume | [file](2026-12-12-begun-platform-infra-screen.md) |
 | 2026-12-12 | Begun | contract | Engineering Leader & Architect ($150–175/hr) | Matched, not applied yet | pending | Leadership + design-review evidence thin | — |
 | 2026-12-12 | Mock | mock | Eng Leader & Architect | Mock 2 | done | Bot inflates design to built | [file](2026-12-12-mock-eng-leader-architect.md) |
+| 2026-12-12 | Mock | mock | Coding, DSA, testing | Mock 3 | in progress | — | [file](2026-12-12-mock-coding-dsa-testing.md) |
 | 2026-12-12 | Mock | mock | Full stack (AI-led) | Mock 1 | in progress | — | [file](2026-12-12-mock-fullstack.md) |
