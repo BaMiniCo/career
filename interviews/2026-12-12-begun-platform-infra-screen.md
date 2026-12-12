@@ -31,3 +31,12 @@ New, not on resume (confirm): Minikube deploy previews at Blinkit; live breach c
 ## Q4. What made the doc excellent, not just accurate + one real moment
 - Answer: written for the person running it (exact commands, pre-flight, per-step rollback, pilot). Moment: Terraform plan not clean → stop rule held, no apply. Not scored.
 - Added to Q2: many Meltano blog posts for customers and general readers.
+
+## Q5–Q7. Industries/countries, start date + hours, catch-up
+- Bot recorded UK/US/India. Start immediately, 10–15 h/week, evenings and weekends.
+
+## Q8. Most active technical problem now
+- **Score:** 4/5 content, 3/5 delivery
+- **Worked:** real, current, deep Singer knowledge; clear goal (state lives with the data, easy rollback, time travel).
+- **Marked down:** ~3 min, many "so what happens"; didn't say the core insight (data + state committed together can't drift); no unsolved part named; "single HDK"; "deduplication" said for duplication.
+- Saved: `work/state-with-data-in-target.md`
