@@ -1,0 +1,21 @@
+# Begun: Platform & Infrastructure Engineer ($150–175/hr)
+
+- **Date:** 2026-12-12
+- **Type:** contract (practice run of the screen)
+- **Role:** review AI-written design docs, migration plans, runbooks
+- **Result:** pending
+
+## Q1. Walk me through your career
+- **Score:** 3/5
+- **Worked:** platform keywords at every job; clear time order; strong close.
+- **Marked down:** numbers and scope changed from the resume (see below); breach story unclear and maybe confidential; "Redis distributed logs" (should be locks).
+
+| Said | Resume says |
+|---|---|
+| Led multiple teams | Led a pod of 4 |
+| 5,000–10,000 truck trips | About 4,000 truck trips a day |
+| Lead of the core platform (5X) | Top contributor to the core platform |
+| Moved to GKE from AWS | Moved production onto GKE (source cloud not stated) |
+| Airbyte migration for multiple clients | One enterprise data platform |
+
+New, not on resume (confirm): Minikube deploy previews at Blinkit; live breach containment at Meltano.

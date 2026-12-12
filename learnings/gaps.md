@@ -5,6 +5,7 @@ Seen = how many interviews exposed this gap. Sort by Seen, highest first.
 | Gap | Seen | Last seen | Priority | Plan | Status |
 |---|---|---|---|---|---|
 | Bots record ideas as built features | 5 | 2026-12 | High | Open every self-healing answer with the built vs planned line in `profile.md` | open |
+| Numbers and scope inflate when speaking (teams, trips, "lead") | 1 | 2026-12-12 | High | Memorise the resume numbers: pod of 4, ~4,000 trips/day, top contributor. Say them exactly | open |
 | Invented "illustrative" stories said as real | 2 | 2026-12 | High | Only tell stories written in `work/`. Say "I would design it like…" for the rest | open |
 | Intro is personal, not professional | 2 | 2026-12 | High | Drill the 60-second professional intro (headline, 3 roles, 1 number each, why this role). Hobbies last, one line | open |
 | Real AI usage numbers unknown (tokens, cost) | 1 | 2026-12 | Medium | Check the Claude Code / console usage page monthly and note it in `profile.md` | open |
