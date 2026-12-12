@@ -7,6 +7,9 @@ Source: your own account, 2026-12-12 (Begun platform screen practice). Not on th
 - Infra was **not properly documented**, and much was done by hand: `kubectl` to start or add services, adding cloud and Kubernetes resources manually.
 - When 5X was **acquired by Meltano** ⚠️ (confirm this is public), the infra had to move to Meltano's.
 
+## Why move
+- 5X infra was on **AWS**; moved to **GCP** because AWS bills were high and GCP offered 2 years of credits (your account, 2026-12-12). Note: the Meltano GKE move looks like Azure → GKE in configs; keep the two stories separate.
+
 ## What you personally did
 - **Documented the whole infrastructure.**
 - **Moved manual resources into Terraform.**
