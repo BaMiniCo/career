@@ -25,3 +25,7 @@
 ## Patterns
 - The bot kept turning design into "implemented" (Q11, Q13) and adding facts (countries, morning slots). Correct each in the first sentence.
 - Strongest: invariant thinking, honest "proves half" limits, measurement over guesses.
+
+## Close
+- Bot: no client or task details before selection.
+- You: love system design and migrations; "I always keep a runbook for different scenarios" (⚠️ new claim, no runbook evidence yet); API correctness is core; "good with anything".

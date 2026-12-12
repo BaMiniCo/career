@@ -11,6 +11,7 @@ Seen = how many interviews exposed this gap. Sort by Seen, highest first.
 | Intro is personal, not professional | 2 | 2026-12 | High | Drill the 60-second professional intro (headline, 3 roles, 1 number each, why this role). Hobbies last, one line | open |
 | Real AI usage numbers unknown (tokens, cost) | 1 | 2026-12 | Medium | Check the Claude Code / console usage page monthly and note it in `profile.md` | open |
 | GKE move: said "from AWS", configs suggest Azure | 1 | 2026-12-12 | High | Confirm the source cloud | open |
+| Runbooks claimed, no example ready | 1 | 2026-12-12 | High | Write `work/runbook-example.md`: one real runbook (scenario, steps, rollback, who used it) | open |
 | Location mismatch: Odisha vs resume Bengaluru | 1 | 2026-12 | Low | Make resume and spoken answer match | open |
 | No measured numbers (latency, volume, counts) | 3 | 2026-11 | High | Run tap-usgs-earthquakes over one busy month; count requests, time it. Collect real numbers for each story | open |
 | Self-healing incident facts not written down | 3 | 2026-11 | High | Write `work/self-healing-swarm.md`: why the swarm started, the fix, how it was verified | open |
