@@ -18,3 +18,4 @@ Type: `full-time`, `contract`, `mock`. Result: `pending`, `passed`, `rejected`, 
 | 2026-12-12 | Mock | mock | Coding, DSA, testing | Mock 3 | done | — | [file](2026-12-12-mock-coding-dsa-testing.md) |
 | 2026-12-12 | Mock | mock | Full stack (AI-led) | Mock 1 | in progress | — | [file](2026-12-12-mock-fullstack.md) |
 | 2026-12-15 | Databricks | full-time | Senior Forward Deployed Engineer (Remote, India) | Matched, not applied yet | pending | No Databricks/Spark hands-on | — |
+| 2026-12-15 | Clera Labs | contract | Coding Expert, AI Trainer ($100/hr) | Matched, not applied yet | pending | Coding test without AI tools; India not in country list | — |
