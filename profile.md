@@ -24,9 +24,7 @@ Source: resume in github.com/BaMiniCo/portfolio, 2026 version.
 
 ## Stated in interviews, not on the resume (confirm, then add to resume)
 
-- Business Central connector for Britannia Bank: Entra ID OAuth app, one-click "Connect with Microsoft", built in 3 days.
 - Kafka, Celery and Temporal for async work (Meltano, Blinkit).
-- React full-time recently: the new React/TypeScript UI at Meltano, Nov–Dec 2026 (see `work/meltano-private-repos.md`).
 - Agent swarm incident: 92 pipelines failed, thousands of agent runs, context mixed between pipelines.
 
 ## Self-healing pipelines: built vs planned
@@ -43,6 +41,8 @@ Source: resume in github.com/BaMiniCo/portfolio, 2026 version.
 | Pause diagnostics on a dead Claude key, notify members (MEL-852) | |
 
 ## Other facts stated in interviews
+
+- On resume since 2026-12-15: Business Central connector (Britannia Bank, named as "a banking customer"), new React/TypeScript UI at Meltano.
 
 - 5X infra migration (see `work/5x-control-plane-migration.md`): documented all infra, moved manual work to Terraform, wrote the phased plan with per-step rollback. 5X acquired by Meltano ⚠️ confirm public.
 
