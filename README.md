@@ -12,6 +12,7 @@ Private log of my job search, interviews and real work.
 | `learnings/gaps.md` | Skill gaps found across interviews, and the upskilling plan. |
 | `learnings/answer-bank.md` | Best answers to questions I get asked again and again. |
 | `work/` | Notes on my real work: projects, decisions, results. |
+| `applications/<company>/` | Tailored resume (`resume.html` + PDF) and form answers. Build: `node applications/build.js <company>`. |
 
 ## Flow after each interview
 
