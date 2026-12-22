@@ -11,6 +11,7 @@ Private log of my job search, interviews and real work.
 | `interviews/YYYY-MM-DD-company-round.md` | One file per interview, from `interviews/_template.md`. |
 | `learnings/gaps.md` | Skill gaps found across interviews, and the upskilling plan. |
 | `learnings/answer-bank.md` | Best answers to questions I get asked again and again. |
+| `learnings/cold-email.md` | Cold email structure and template. |
 | `work/` | Notes on my real work: projects, decisions, results. |
 | `applications/<company>/` | Tailored resume (`resume.html` + PDF) and form answers. Build: `node applications/build.js <company>`. |
 
